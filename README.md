@@ -466,3 +466,12 @@ Transform how software is created. Today.
 </div>---
 
 PENTARCHON LLM: Where Vision Meets Code, Powered by DeepSeek AI Research Technology
+
+## Index
+
+The documents in this repository, in reading order:
+
+1. `WHITEPAPER`
+2. `SPECIFICATION`
+3. `COMPREHENSIVE TECHNICAL IMPLEMENTATION`
+4. `COMPLETE PROJECT PACKAGE`
